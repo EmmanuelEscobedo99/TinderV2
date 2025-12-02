@@ -1,0 +1,38 @@
+.login-bg {
+  height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #ff4458, #ff7a00);
+}
+
+.login-card {
+  max-width: 380px;
+  width: 100%;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: none;
+  color: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.title-logo {
+  font-weight: 700;
+  color: black;
+}
+
+.text-accent {
+  color: #f15e5eff;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.4);
+  margin: 15px 0;
+}
+
+input.form-control {
+  height: 45px;
+  border-radius: 12px;
+  border: none;
+  padding-left: 15px;
+}

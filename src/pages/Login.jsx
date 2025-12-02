@@ -1,0 +1,51 @@
+import React from 'react'
+import { Card, CardBody, Form, FormGroup, Input, Button } from "reactstrap";
+import "./../css/Login.css";
+
+
+export const Login = () => {
+  return (
+    <div className="login-bg d-flex justify-content-center align-items-center">
+      <Card className="login-card">
+        <CardBody>
+          <h2 className="text-center mb-4 title-logo">
+            Tinder<span className="text-accent">V2</span>
+          </h2>
+
+          <Form>
+            <FormGroup>
+              <Input type="email" placeholder="Correo" />
+            </FormGroup>
+
+            <FormGroup className="mb-4">
+              <Input type="password" placeholder="Contraseña" />
+            </FormGroup>
+
+            <Button color="light" className="w-100 text-danger fw-bold mb-3">
+              Iniciar Sesión
+            </Button>
+
+            <div className="divider"></div>
+
+            <Button outline color="dark" className="w-100 fw-bold">
+              Crear Cuenta
+            </Button>
+            <Button
+              color="light"
+              className="w-100 fw-bold mb-3 mt-5 d-flex align-items-center justify-content-center gap-2"
+              onClick={''}
+            >
+              <img
+                src="https://developers.google.com/identity/images/g-logo.png"
+                alt="Google"
+                width="20"
+                height="20"
+              />
+              Continuar con Google
+            </Button>
+          </Form>
+        </CardBody>
+      </Card>
+    </div>
+  );
+}
