@@ -1,9 +1,16 @@
 import React from 'react'
 import { Card, CardBody, Form, FormGroup, Input, Button } from "reactstrap";
 import "./../css/Login.css";
-
+import { useNavigate } from 'react-router-dom';
 
 export const Login = () => {
+
+  const navigate = useNavigate();
+
+  const createAccount = () => {
+    navigate('/createAccount');
+  }
+
   return (
     <div className="login-bg d-flex justify-content-center align-items-center">
       <Card className="login-card">
@@ -27,7 +34,7 @@ export const Login = () => {
 
             <div className="divider"></div>
 
-            <Button outline color="dark" className="w-100 fw-bold">
+            <Button onClick={createAccount} outline color="dark" className="w-100 fw-bold">
               Crear Cuenta
             </Button>
             <Button

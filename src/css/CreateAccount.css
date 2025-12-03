@@ -1,0 +1,60 @@
+/* Fondo igual al del login */
+.register-bg {
+  height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #ff4458,
+    #ff7a7a 40%,
+    #ffe8e8 100%
+  );
+}
+
+/* Card igual a login */
+.register-card {
+  width: 400px;
+  padding: 25px;
+  border-radius: 20px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  background: #ffffffee;
+  backdrop-filter: blur(10px);
+}
+
+/* Título */
+.title-logo {
+  font-size: 2.4rem;
+  font-weight: 900;
+  color: #ff4458;
+}
+
+.text-accent {
+  color: #000;
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.15);
+  margin: 20px 0;
+}
+
+/* Inputs */
+input.form-control {
+  height: 48px;
+  border-radius: 12px;
+  border: 1.5px solid #ddd;
+  padding-left: 15px;
+  font-size: 1rem;
+}
+
+/* Botones */
+button {
+  height: 48px;
+  border-radius: 12px !important;
+  font-size: 1rem !important;
+}
+
+/* Google button spacing and icon alignment */
+button img {
+  margin-right: 8px;
+}
