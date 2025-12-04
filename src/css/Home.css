@@ -1,0 +1,310 @@
+/* Fondo igual al SetupProfile */
+.home-bg {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff4d6d, #ff6b81, #ffa5b0);
+  background-size: cover;
+  display: flex;
+  position: relative;
+  padding: 15px;
+}
+
+/* CARD PRINCIPAL */
+.home-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+}
+
+/* IMAGEN */
+.home-img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+/* Nombre estilo Setup */
+.home-name {
+  font-size: 28px;
+  font-weight: bold;
+  color: black;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Descripción */
+.home-desc {
+  font-size: 16px;
+  color: black;
+  margin-top: 5px;
+}
+
+/* BOTONES */
+.home-actions {
+  position: fixed;      /* fijo para que siempre estén abajo */
+  bottom: 25px;         /* más abajo */
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  z-index: 10;          /* para que no se oculten */
+}
+
+/* Botones */
+.action-btn {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  border: none;
+  background: white;
+  color: #ff4d6d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.25);
+  transition: 0.2s ease-in-out;
+}
+
+.action-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Colores */
+.btn-dislike {
+  color: #ff3b3b;
+}
+
+.btn-like {
+  color: #24d65c;
+}
+
+.btn-superlike {
+  color: #3dbbff;
+}
+
+/* Botón de configuraciones */
+.settings-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  border: none;
+  background: white;
+  color: #ff4458;
+  padding: 10px;
+  border-radius: 50%;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  z-index: 20;
+}
+
+/* Sidebar */
+.config-panel {
+  position: fixed;
+  top: 0;
+  right: -350px;
+  width: 320px;
+  height: 100%;
+  background: white;
+  box-shadow: -4px 0 14px rgba(0,0,0,0.2);
+  transition: 0.3s ease;
+  padding: 20px;
+  z-index: 30;
+}
+
+.config-panel.show {
+  right: 0;
+}
+
+.config-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.config-content {
+  margin-top: 20px;
+}
+
+.config-item {
+  margin-bottom: 20px;
+}
+
+.config-item label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.config-select,
+.config-toggle {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Fondo general */
+.home-bg {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(180deg, #ff5065 0%, #d40055 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+/* TARJETA */
+.home-card {
+  width: 380px;
+  max-width: 90%;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+/* ANIMACIONES */
+.home-card.like {
+  transform: translateX(120px) rotate(15deg);
+  opacity: 0;
+}
+
+.home-card.dislike {
+  transform: translateX(-120px) rotate(-15deg);
+  opacity: 0;
+}
+
+.home-card.superlike {
+  transform: translateY(-120px);
+  opacity: 0;
+}
+
+/* IMAGEN */
+.home-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+/* TEXTOS */
+.home-name {
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.home-desc {
+  color: #555;
+  margin-top: 6px;
+}
+
+/* BOTONES PRINCIPALES */
+.home-actions {
+  position: absolute;
+  bottom: 45px;
+  display: flex;
+  gap: 22px;
+}
+
+.action-btn {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  box-shadow: 0px 4px 14px rgba(0,0,0,0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  transform: scale(1.15);
+}
+
+.btn-dislike {
+  color: #444;
+}
+
+.btn-like {
+  color: #ff375e;
+}
+
+.btn-superlike {
+  color: #00a6ff;
+}
+
+/* BOTÓN CONFIGURACIÓN */
+.settings-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: #fff;
+  border: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+/* PANEL DESLIZABLE */
+.config-panel {
+  position: fixed;
+  right: -340px;
+  top: 0;
+  width: 320px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: -2px 0px 15px rgba(0,0,0,0.25);
+  transition: 0.4s ease;
+  padding: 20px;
+}
+
+.config-panel.show {
+  right: 0;
+}
+
+/* HEADER */
+.config-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* ELEMENTOS DEL PANEL */
+.config-item {
+  margin-bottom: 18px;
+}
+
+.config-select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.config-toggle {
+  transform: scale(1.3);
+}

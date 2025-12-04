@@ -15,9 +15,18 @@ export const Login = () => {
     <div className="login-bg d-flex justify-content-center align-items-center">
       <Card className="login-card">
         <CardBody>
-          <h2 className="text-center mb-4 title-logo">
-            Tinder<span className="text-accent">V2</span>
+          <h2 className="text-center mb-4">
+            <img
+              src="/public/logo-Tinder.png"   
+              alt="Tinder V2"
+              className="login-logo"
+            />
+            v2
           </h2>
+
+          {/*<h2 className="text-center mb-4 title-logo">
+            Tinder<span className="text-accent">V2</span>
+          </h2>*/}
 
           <Form>
             <FormGroup>
